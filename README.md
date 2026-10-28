@@ -9,7 +9,7 @@
   "role": "Software Engineer @ Intuit",
   "focus": "Backend, Distributed Systems & AI Tooling",
   "location": "Mountain View, CA",
-  "stack": ["Java", "Spring", "Kafka", "Redis", "GraphQL", "AWS EKS", "Python"],
+  "stack": ["Java", "Spring", "Kafka", "Redis", "GraphQL", "Docker", "Kubernetes", "AWS EKS", "Python"],
   "now": "QuickBooks Risk Management (Drools rules for fraud & lending)",
   "before": "QuickBooks Sales & Invoicing (tier-0, primary on-call)"
 }
@@ -90,8 +90,6 @@
 > I also build **AI tooling**: a LangChain agent with a Splunk MCP server that cut on-call triage from 45 to 10 minutes, and an MCP server used by 250+ engineers.
 >
 > Now on **QuickBooks Risk Management**, I write and ship Drools rules for fraud, sanctions screening, and lending decisions.
->
-> Open to **Software Engineer roles in Backend / Distributed Systems**. Feel free to reach out!
 
 ---
 
