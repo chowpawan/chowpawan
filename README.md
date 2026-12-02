@@ -5,7 +5,7 @@
 ```bash
 /pavan $ cat about.json
 {
-  "name": "Venkata Pavan Kalyan Poka",
+  "name": "Pavan Poka",
   "role": "Software Engineer @ Intuit",
   "focus": "Backend, Distributed Systems & AI Tooling",
   "location": "Mountain View, CA",
