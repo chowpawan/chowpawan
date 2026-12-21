@@ -68,6 +68,14 @@
 
 ---
 
+## 🌍 Open Source Contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| [**Faust**](https://github.com/faust-streaming/faust) (Kafka stream processing for Python, originally built at Robinhood) | [**Fixed a data-loss bug in offset commits**](https://github.com/faust-streaming/faust/pull/807): with concurrent agents, off-by-one errors in commit and gap tracking let the consumer commit past messages that were still being processed, so they were lost after a crash. Reproduced on a real Kafka broker, including transactional topics, and added regression tests | ✅ Merged |
+
+---
+
 ## 🚀 Featured Projects
 
 | Project | Description | Stack |
